@@ -13,3 +13,6 @@ allowBuilds:
   dprint: true
   esbuild: true
   svelte-preprocess: true
+
+publicHoistPattern:
+  - '*eslint*'
